@@ -1,0 +1,5 @@
+# ignore pptx files
+*.pptx
+
+# ignore .env files
+.env
